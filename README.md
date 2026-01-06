@@ -4,314 +4,387 @@ A modern, feature-rich admin dashboard for managing a ride-sharing/transport app
 
 ![Admin Panel](https://img.shields.io/badge/React-18.2-blue) ![Vite](https://img.shields.io/badge/Vite-5.0-purple) ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.3-teal)
 
-## ✨ Features
+---
 
-### 📊 Dashboard
+## 🚀 Quick Start
 
-- Real-time statistics overview (Drivers, Passengers, Active Trips, Revenue)
-- Performance data table with yearly metrics (2012-2018)
-- Paginated table with customizable rows per page
-- Clean, modern UI with data visualization
+### Prerequisites
 
-### 🗺️ Map Configuration
+Before you begin, ensure you have the following installed on your system:
 
-- Secure API key management with show/hide toggle
-- Feature toggles for map services:
-  - Routing
-  - Geocoding
-  - Traffic
-  - Places
-  - Directions
-- Cost tracking for "Starter Pro" plan
-- API usage monitoring with visual progress bars
+- **Node.js** (v16.0 or higher) - [Download here](https://nodejs.org/)
+- **npm** (comes with Node.js) or **yarn**
+- A modern web browser (Chrome, Firefox, Safari, or Edge)
+- A code editor (VS Code recommended)
+
+### Installation & Setup
+
+1. **Navigate to the project directory**
+
+   ```bash
+   cd admin_panel
+   ```
+
+2. **Install dependencies**
+
+   ```bash
+   npm install
+   ```
+
+   This will install all required packages:
+
+   - React 18.2
+   - Vite 5.0
+   - Tailwind CSS 3.3
+   - React Router DOM 6.21
+   - Lucide React (icons)
+   - Axios (HTTP client)
+
+3. **Start the development server**
+
+   ```bash
+   npm run dev
+   ```
+
+4. **Open your browser**
+
+   The application will automatically open at `http://localhost:3000`
+
+   If port 3000 is busy, Vite will use the next available port (3001, 3002, etc.)
+
+### 🎉 You're Ready!
+
+The admin panel should now be running. You'll see:
+
+- A sidebar with user profile and navigation
+- Dashboard with statistics
+- Driver and Passenger management pages
+- Map configuration settings
+- User settings page
+
+---
+
+## 📱 Features Overview
+
+### 🔍 Global Search
+
+- **Real-time search** across all drivers and passengers
+- Search by name, phone number, email, or vehicle number
+- **Click any result** to navigate to the respective page
+- Smart dropdown with categorized results
+
+### � Dashboard
+
+- Real-time statistics (Drivers, Passengers, Active Trips, Revenue in Nu.)
+- Performance data table with pagination
+- Customizable rows per page (5, 10, 20)
+- Clean data visualization
 
 ### 🚕 Driver Management
 
-- Complete CRUD operations (Create, Read, Update, Delete)
-- Driver profiles with comprehensive data:
-  - Full Name
-  - Email Address
-  - Phone Number
-  - Vehicle Number
-  - License Number
-  - ID Number
-  - Bank Account Number
-- Status management (Activate/Deactivate)
-- Advanced search functionality
-- Responsive table view
+- Add, edit, and delete drivers
+- Comprehensive driver profiles:
+  - Full Name, Email, Phone Number
+  - Vehicle Number, License Number
+  - ID Number, Bank Account Number
+- Activate/Deactivate status toggle
+- Search and filter functionality
 
 ### 👥 Passenger Management
 
-- Complete passenger profile management
-- Passenger data fields:
-  - Full Name
-  - Phone Number
-  - Email Address
-  - Physical Address
-  - Gender
-- Card-based grid layout
-- Search and filter capabilities
-- Add, Edit, and Delete operations
+- Complete passenger CRUD operations
+- Passenger information:
+  - Name, Phone, Email
+  - Physical Address, Gender
+- Beautiful card-based layout
+- Individual search per page
+
+### 🗺️ Map Configuration
+
+- Secure API key management (show/hide toggle)
+- Toggle map features:
+  - Routing, Geocoding, Traffic
+  - Places, Directions
+- Cost tracking in Nu. (Bhutanese Ngultrum)
 
 ### ⚙️ Settings
 
 - User profile management
-- Password change functionality
-- Language and timezone preferences
-- Notification settings (Email, Push, SMS)
-- Account information display
+- Password change
+- Notification preferences (Email, Push, SMS)
+- Language and timezone settings
+- Security options (2FA, session timeout)
 
-## 🎨 Design Features
+---
 
-- **Clean, Minimalist UI**: Modern enterprise SaaS aesthetic
-- **Light Theme**: White background with subtle grey borders
-- **Professional Sidebar**: User profile display with navigation
-- **Responsive Layout**: Works seamlessly on all devices
-- **Search Integration**: Top navigation bar with search
-- **Material Design Elements**: Clean borders, professional fonts
+## 🛠️ Available Commands
 
-## 🛠️ Tech Stack
+| Command           | Description                              |
+| ----------------- | ---------------------------------------- |
+| `npm run dev`     | Start development server with hot reload |
+| `npm run build`   | Build the app for production             |
+| `npm run preview` | Preview the production build locally     |
+| `npm run lint`    | Run ESLint to check code quality         |
 
-- **Frontend Framework**: React 18.2
-- **Build Tool**: Vite 5.0
-- **Styling**: Tailwind CSS 3.3
-- **Routing**: React Router DOM v6.21
-- **Icons**: Lucide React
-- **HTTP Client**: Axios
-- **Development**: Hot Module Replacement (HMR)
+### Development Tips
 
-## 📦 Installation
+- **Hot Module Replacement (HMR)** is enabled - your changes appear instantly
+- The dev server runs on port **3000** by default
+- Press `q` in the terminal to quit the dev server
+- Use `Ctrl + C` to stop the server
 
-1. **Clone the repository**
+---
 
-```bash
-git clone <repository-url>
-cd admin_panel
-```
-
-2. **Install dependencies**
-
-```bash
-npm install
-```
-
-3. **Start development server**
-
-```bash
-npm run dev
-```
-
-The application will be available at `http://localhost:3000`
-
-## 🚀 Available Scripts
-
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm run preview` - Preview production build
-- `npm run lint` - Run ESLint
-
-## 📁 Project Structure
+## � Project Structure
 
 ```
 admin_panel/
 ├── src/
 │   ├── components/
-│   │   └── Layout.jsx          # Main layout with sidebar
+│   │   └── Layout.jsx              # Main layout with sidebar & search
 │   ├── pages/
-│   │   ├── Dashboard.jsx       # Dashboard with stats & table
-│   │   ├── MapConfiguration.jsx # Map API settings
-│   │   ├── DriverManagement.jsx # Driver CRUD
-│   │   ├── PassengerManagement.jsx # Passenger CRUD
-│   │   └── Settings.jsx        # User settings
-│   ├── App.jsx                 # Main app with routing
-│   ├── main.jsx                # Entry point
-│   └── index.css               # Global styles
-├── public/                     # Static assets
-├── index.html                  # HTML template
-├── vite.config.js             # Vite configuration
-├── tailwind.config.js         # Tailwind configuration
-└── package.json               # Dependencies
+│   │   ├── Dashboard.jsx           # Stats and performance table
+│   │   ├── DriverManagement.jsx    # Driver CRUD operations
+│   │   ├── PassengerManagement.jsx # Passenger CRUD operations
+│   │   ├── MapConfiguration.jsx    # Map API settings
+│   │   └── Settings.jsx            # User preferences
+│   ├── App.jsx                     # Main app with routing
+│   ├── main.jsx                    # Application entry point
+│   └── index.css                   # Global styles & Tailwind
+├── public/                         # Static assets
+├── index.html                      # HTML template
+├── package.json                    # Project dependencies
+├── vite.config.js                  # Vite configuration (port 3000)
+├── tailwind.config.js              # Tailwind customization
+├── postcss.config.js               # PostCSS configuration
+└── README.md                       # This file
 ```
 
-## 🗄️ Database Schema
+### Key Files Explained
 
-### **Driver Entity**
-
-```sql
-CREATE TABLE drivers (
-    id SERIAL PRIMARY KEY,
-    full_name VARCHAR(255) NOT NULL,
-    email VARCHAR(255) UNIQUE NOT NULL,
-    phone_no VARCHAR(20) NOT NULL,
-    vehicle_no VARCHAR(50) NOT NULL,
-    license_no VARCHAR(50) UNIQUE NOT NULL,
-    id_no VARCHAR(50) UNIQUE NOT NULL,
-    bank_account_no VARCHAR(50) NOT NULL,
-    status VARCHAR(20) DEFAULT 'active' CHECK (status IN ('active', 'inactive')),
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
-);
-
--- Indexes for better performance
-CREATE INDEX idx_driver_email ON drivers(email);
-CREATE INDEX idx_driver_status ON drivers(status);
-CREATE INDEX idx_driver_license ON drivers(license_no);
-```
-
-### **Passenger Entity**
-
-```sql
-CREATE TABLE passengers (
-    id SERIAL PRIMARY KEY,
-    name VARCHAR(255) NOT NULL,
-    phone_no VARCHAR(20) NOT NULL,
-    email VARCHAR(255) UNIQUE NOT NULL,
-    address TEXT NOT NULL,
-    gender VARCHAR(20) CHECK (gender IN ('Male', 'Female', 'Other')),
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
-);
-
--- Indexes
-CREATE INDEX idx_passenger_email ON passengers(email);
-CREATE INDEX idx_passenger_phone ON passengers(phone_no);
-```
-
-### **Map Configuration Entity**
-
-```sql
-CREATE TABLE map_config (
-    id SERIAL PRIMARY KEY,
-    api_key VARCHAR(255) NOT NULL,
-    routing_enabled BOOLEAN DEFAULT true,
-    geocoding_enabled BOOLEAN DEFAULT true,
-    traffic_enabled BOOLEAN DEFAULT false,
-    places_enabled BOOLEAN DEFAULT true,
-    directions_enabled BOOLEAN DEFAULT true,
-    monthly_cost DECIMAL(10, 2) DEFAULT 0.00,
-    api_calls_count INTEGER DEFAULT 0,
-    api_calls_limit INTEGER DEFAULT 100000,
-    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
-);
-```
-
-### **Trips Entity** (Optional for tracking)
-
-```sql
-CREATE TABLE trips (
-    id SERIAL PRIMARY KEY,
-    driver_id INTEGER REFERENCES drivers(id) ON DELETE CASCADE,
-    passenger_id INTEGER REFERENCES passengers(id) ON DELETE CASCADE,
-    pickup_location POINT NOT NULL,
-    dropoff_location POINT NOT NULL,
-    pickup_address TEXT,
-    dropoff_address TEXT,
-    distance DECIMAL(10, 2),
-    duration INTEGER, -- in minutes
-    fare DECIMAL(10, 2),
-    status VARCHAR(20) DEFAULT 'pending' CHECK (status IN ('pending', 'active', 'completed', 'cancelled')),
-    started_at TIMESTAMP,
-    completed_at TIMESTAMP,
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-);
-
--- Indexes
-CREATE INDEX idx_trip_driver ON trips(driver_id);
-CREATE INDEX idx_trip_passenger ON trips(passenger_id);
-CREATE INDEX idx_trip_status ON trips(status);
-CREATE INDEX idx_trip_created ON trips(created_at);
-```
-
-## 🔌 API Integration
-
-### Backend API Endpoints (Suggested)
-
-#### Driver Management
-
-- `GET /api/drivers` - Get all drivers
-- `GET /api/drivers/:id` - Get driver by ID
-- `POST /api/drivers` - Create new driver
-- `PUT /api/drivers/:id` - Update driver
-- `PATCH /api/drivers/:id/status` - Toggle driver status
-- `DELETE /api/drivers/:id` - Delete driver
-
-#### Passenger Management
-
-- `GET /api/passengers` - Get all passengers
-- `GET /api/passengers/:id` - Get passenger by ID
-- `POST /api/passengers` - Create new passenger
-- `PUT /api/passengers/:id` - Update passenger
-- `DELETE /api/passengers/:id` - Delete passenger
-
-#### Map Configuration
-
-- `GET /api/map-config` - Get map configuration
-- `PUT /api/map-config` - Update map configuration
-- `GET /api/map-config/usage` - Get API usage statistics
-
-## 🎯 Next Steps
-
-### Backend Integration
-
-1. Set up a REST API (Node.js + Express, Django, or similar)
-2. Connect to a database (PostgreSQL, MySQL, or MongoDB)
-3. Implement authentication (JWT tokens)
-4. Update the frontend to use real API calls
-
-### Recommended Backend Stack
-
-- **Node.js + Express.js** + PostgreSQL
-- **Python + Django/FastAPI** + PostgreSQL
-- **Ruby on Rails** + PostgreSQL
-
-### Example API Integration (Axios)
-
-```javascript
-// services/api.js
-import axios from "axios";
-
-const API_BASE_URL = "http://localhost:5000/api";
-
-export const driverService = {
-  getAll: () => axios.get(`${API_BASE_URL}/drivers`),
-  getById: (id) => axios.get(`${API_BASE_URL}/drivers/${id}`),
-  create: (data) => axios.post(`${API_BASE_URL}/drivers`, data),
-  update: (id, data) => axios.put(`${API_BASE_URL}/drivers/${id}`, data),
-  delete: (id) => axios.delete(`${API_BASE_URL}/drivers/${id}`),
-  toggleStatus: (id) => axios.patch(`${API_BASE_URL}/drivers/${id}/status`),
-};
-```
-
-## 🔐 Security Considerations
-
-- Implement proper authentication and authorization
-- Secure API keys and sensitive data
-- Use HTTPS in production
-- Implement rate limiting on APIs
-- Validate and sanitize all user inputs
-- Use environment variables for configuration
-
-## 📱 Responsive Design
-
-The application is fully responsive and works on:
-
-- 📱 Mobile devices (320px and up)
-- 📱 Tablets (768px and up)
-- 💻 Laptops (1024px and up)
-- 🖥️ Desktops (1280px and up)
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
-## 👨‍💻 Developer
-
-Built with ❤️ for modern ride-sharing applications
+- **`Layout.jsx`**: Contains the sidebar, global search bar, and navigation menu
+- **`Dashboard.jsx`**: Main dashboard with statistics cards and data table
+- **`DriverManagement.jsx`**: Full CRUD for drivers with modal forms
+- **`PassengerManagement.jsx`**: Passenger management with card layout
+- **`MapConfiguration.jsx`**: API key management and feature toggles
+- **`Settings.jsx`**: User settings and preferences
 
 ---
 
-**Note**: This is a frontend-only application. Backend integration is required for production use.
+---
+
+## �️ Technology Stack
+
+| Technology           | Version | Purpose                                 |
+| -------------------- | ------- | --------------------------------------- |
+| **React**            | 18.2    | Frontend framework                      |
+| **Vite**             | 5.0     | Build tool & dev server                 |
+| **Tailwind CSS**     | 3.3     | Utility-first styling                   |
+| **React Router DOM** | 6.21    | Client-side routing                     |
+| **Lucide React**     | 0.294   | Beautiful icon library                  |
+| **Axios**            | 1.6.2   | HTTP client (ready for API integration) |
+| **PostCSS**          | 8.4     | CSS processing                          |
+| **Autoprefixer**     | 10.4    | CSS vendor prefixing                    |
+
+---
+
+## 🎨 Design & UI
+
+- **Theme**: Light mode with clean, minimalist design
+- **Color Scheme**: Primary blue (#3B82F6) with grey accents
+- **Layout**: Sidebar navigation with collapsible menu
+- **Typography**: System fonts for optimal performance
+- **Responsive**: Mobile-first design, works on all screen sizes
+- **Icons**: Lucide React for consistent, beautiful icons
+
+---
+
+## 💡 How to Use
+
+### Navigating the App
+
+1. **Dashboard**: View statistics and performance metrics
+2. **Drivers**: Click on "Drivers" in sidebar to manage drivers
+3. **Passengers**: Access passenger management from sidebar
+4. **Map Configuration**: Set up your map API settings
+5. **Settings**: Configure your preferences
+
+### Using the Global Search
+
+1. Click on the search bar at the top
+2. Type a driver/passenger name, phone, email, or vehicle number
+3. Click on any result to navigate to that section
+4. Press the X button or click outside to close
+
+### Managing Drivers
+
+1. Click "Add Driver" button
+2. Fill in all required fields
+3. Click "Save" to add the driver
+4. Use the edit/delete icons for existing drivers
+5. Toggle status to activate/deactivate
+
+### Managing Passengers
+
+1. Click "Add Passenger" button
+2. Enter passenger details
+3. Click "Save" to create
+4. Cards display all passenger info
+5. Edit or delete using the action buttons
+
+---
+
+## 🔧 Configuration
+
+### Changing the Port
+
+Edit `vite.config.js`:
+
+```javascript
+export default defineConfig({
+  server: {
+    port: 3000, // Change this to your desired port
+    open: true,
+  },
+});
+```
+
+### Customizing Colors
+
+Edit `tailwind.config.js`:
+
+```javascript
+theme: {
+  extend: {
+    colors: {
+      primary: {
+        50: '#eff6ff',
+        // ... add your custom colors
+      },
+    },
+  },
+},
+```
+
+---
+
+## 📝 Current Status
+
+### ✅ Completed Features
+
+- Full React application setup
+- 5 functional pages with routing
+- Global search functionality
+- Driver management (CRUD operations)
+- Passenger management (CRUD operations)
+- Map configuration page
+- Settings page
+- Responsive sidebar navigation
+- Currency in Nu. (Bhutanese Ngultrum)
+
+### � Using Mock Data
+
+Currently, the application uses mock/dummy data stored in component state. This is perfect for:
+
+- Development and testing
+- UI/UX demonstration
+- Learning React concepts
+
+### 🚀 Ready for Backend Integration
+
+The app is structured to easily connect to a backend API. Simply:
+
+1. Create your backend API (Node.js, Python, etc.)
+2. Replace mock data with API calls using Axios
+3. Add authentication/authorization
+4. Deploy to production
+
+---
+
+## ❓ Troubleshooting
+
+### Port Already in Use
+
+```bash
+Error: Port 3000 is already in use
+```
+
+**Solution**: Either close the application using port 3000, or Vite will automatically use the next available port (3001, 3002, etc.)
+
+### Module Not Found
+
+```bash
+Error: Cannot find module 'react'
+```
+
+**Solution**: Run `npm install` again to ensure all dependencies are installed
+
+### Blank White Screen
+
+**Solution**:
+
+1. Check browser console for errors (F12)
+2. Ensure all files in `src/pages/` have proper default exports
+3. Clear browser cache and reload
+
+### Changes Not Appearing
+
+**Solution**:
+
+1. Save the file (Ctrl+S / Cmd+S)
+2. Check if the dev server is still running
+3. Try refreshing the browser (F5)
+
+---
+
+## 🌟 Features Highlights
+
+### What Makes This Admin Panel Special
+
+- ✨ **Modern Stack**: Built with the latest React 18.2 and Vite 5.0
+- 🔍 **Smart Search**: Global search with real-time results
+- 🎨 **Beautiful UI**: Clean, professional design with Tailwind CSS
+- ⚡ **Fast Performance**: Vite's HMR for instant updates
+- 📱 **Fully Responsive**: Works perfectly on all devices
+- 🔧 **Easy to Customize**: Well-structured, commented code
+- 🚀 **Production Ready**: Just add a backend and deploy!
+
+---
+
+## 📞 Support & Contact
+
+For questions or issues:
+
+1. Check the troubleshooting section above
+2. Review the project structure and code comments
+3. Ensure all dependencies are properly installed
+
+---
+
+## 🎯 Future Enhancements
+
+Potential features to add:
+
+- 🔐 User authentication & authorization
+- 📊 Real-time trip tracking with maps
+- 📈 Advanced analytics & reporting
+- 💬 In-app messaging between drivers/passengers
+- 📱 Push notifications
+- 🌙 Dark mode theme
+- 🌍 Multi-language support
+- 📥 Export data to CSV/PDF
+- 🔔 Real-time updates with WebSockets
+
+---
+
+## 📄 License
+
+This project is open source and available for educational and commercial use.
+
+---
+
+**Built with ❤️ for the Bhutanese ride-sharing community**
+
+_Current Version: 1.0.0 - Frontend Only_
+
+**Note**: This is a frontend-only application using mock data. Backend integration is required for production use.

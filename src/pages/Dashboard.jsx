@@ -36,7 +36,7 @@ const Dashboard = () => {
     },
     {
       title: "Revenue",
-      value: "$45,678",
+      value: "Nu. 45,678",
       change: "+23%",
       icon: TrendingUp,
       color: "bg-orange-500",
@@ -154,11 +154,7 @@ const Dashboard = () => {
   const currentData = performanceData.slice(startIndex, endIndex);
 
   const formatCurrency = (value) => {
-    return new Intl.NumberFormat("en-US", {
-      style: "currency",
-      currency: "USD",
-      minimumFractionDigits: 0,
-    }).format(value);
+    return `Nu. ${(value / 1000).toFixed(0)}k`;
   };
 
   return (
